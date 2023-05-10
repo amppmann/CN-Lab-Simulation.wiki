@@ -34,18 +34,18 @@ $ nautilus .
 
 - After completion 👍🏻 of coding, open terminal in the current directory and execute the following commands  
 ```
-cd ..
+$ cd ..
 ```
 <hr>
 
 ```
-ls
+$ ls waf/
 ```
 <hr>
 
 
 ```
-./waf --run scratch/[your-program-name].cc
+$ ./waf --run scratch/[your-program-name].cc
 ```
 <hr>
 
