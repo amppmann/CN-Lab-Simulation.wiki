@@ -53,8 +53,12 @@ $ ./waf --run scratch/[your-program-name].cc
 <hr>
 
 <div>
-<h5 align="center">Made with 💘 by Ampman 👨🏻‍💻 @sachindsilva16 </h5>
+<h5 align="center">Made with 💘 by Ampman 👨🏻‍💻 </h5>
 </div>
+
+👉 **Official Rep   : [Follow Here](https://github.com/sachindsilva16)**
+<br>
+👉 **Resource Repo :  [Follow Here](https://github.com/amppmann)**
 
 
 
