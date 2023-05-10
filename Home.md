@@ -53,7 +53,7 @@ $ ./waf --run scratch/[your-program-name].cc
 <hr>
 
 <div>
-<h5 align="center">Made with 💘 by Ampman 👨🏻‍💻 </h5>
+<h5 align="center">Made with 💘 by Ampman 👨🏻‍💻 @sachindsilva16 </h5>
 </div>
 
 
