@@ -26,7 +26,7 @@ $ nautilus .
 ```
 <hr>
 
-- Once you locate the folder 📁 "ns-allinone-3.33", click on this folder and look for folder named --> 📁 "ns-3.33".
+- Once you launch the **Finder**, look for the folder 📁 "ns-allinone-3.33", click on this folder and look for folder named --> 📁 "ns-3.33".
 <hr>
 
 - Thereon, you will find the folder named 📁 "scratch". cd into that folder and you're good to go for coding 👨🏻‍💻 .
